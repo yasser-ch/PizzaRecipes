@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Fond luxe -->
+    <color name="luxe_black">#0A0804</color>
+    <color name="luxe_dark">#12100A</color>
+    <color name="luxe_card">#1C1810</color>
+    <color name="luxe_card2">#221E14</color>
+
+    <!-- Or et dorés -->
+    <color name="gold_primary">#D4AF37</color>
+    <color name="gold_light">#F0D060</color>
+    <color name="gold_dark">#A07820</color>
+    <color name="gold_muted">#8B6914</color>
+
+    <!-- Texte -->
+    <color name="text_cream">#FFF8E7</color>
+    <color name="text_warm">#C8B882</color>
+    <color name="text_muted">#6B5E3E</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Accents -->
+    <color name="accent_red">#C0392B</color>
+    <color name="accent_green">#2E7D32</color>
+</resources>

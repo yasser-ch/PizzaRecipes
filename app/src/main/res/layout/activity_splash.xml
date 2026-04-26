@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@color/luxe_black">
+
+    <ImageView
+        android:id="@+id/splashLogo"
+        android:layout_width="180dp"
+        android:layout_height="180dp"
+        android:src="@drawable/pizza1"
+        android:scaleType="centerCrop"
+        android:layout_marginBottom="32dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="✦  L U X E  P I Z Z A  ✦"
+        android:textColor="@color/gold_primary"
+        android:textSize="14sp"
+        android:letterSpacing="0.4"
+        android:fontFamily="serif"
+        android:layout_marginBottom="12dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Gastronomie Italienne"
+        android:textColor="@color/text_warm"
+        android:textSize="13sp"
+        android:fontFamily="serif"/>
+
+</LinearLayout>
